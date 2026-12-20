@@ -48,6 +48,7 @@ Apps marked with **!!** are newly added; please check [Updates](Updates.md) for 
 * [Calendr](https://github.com/pakerwreah/Calendr) (**Free, open source**): Like [Dato](https://apps.apple.com/de/app/dato/id1470584107?l=en-GB&mt=12) (*Paid*), just free and open source. I love Calendr, because it also creates an extra menu bar item for the next reminder/event, so you can see that e.g. something is due in 35 minutes with the name of said thing. Super handy.
 * [PopClip](https://www.popclip.app/) (*Paid*): Great tool to use actions on text you marked. There are a lot of extensions you can simply [download](https://www.popclip.app/extensions/).  I use it so much and miss it the second I use a pc without it. Even if it is just for a quick translation or to google what I marked. Love it.
 * [Shottr](https://shottr.cc/) (**Freemium**): Screenshot tool. I got this and never tried another one. You can pay if you want to support development, but the free version has no limits. It just does everything I want from a screenshot app. **EDIT: you cannot create Captures and a Gradient background without paying.**
+* [ReMynd](https://remyndai.com/) (**Freemium**): macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 </br>
 
